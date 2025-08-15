@@ -1,0 +1,6 @@
+name: daily-weather-flow
+flow_name: daily_flow
+schedule:
+  interval: 1d  # Run every 1 day
+  anchor_date: "2025-08-16T00:00:00Z"  # Optional: start time
+entrypoint: daily_tasks.py:daily_flow
